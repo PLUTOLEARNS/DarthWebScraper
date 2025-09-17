@@ -1,4 +1,4 @@
-# ⚠️ DarkWeb Scraper Pro ⚠️
+# ⚠️ DarthWeb Scraper⚠️
 
 ## 🚨 IMPORTANT LEGAL DISCLAIMERS AND WARNINGS 🚨
 
